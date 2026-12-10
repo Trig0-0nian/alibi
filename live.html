@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Live Room · Alibi</title>
+  <meta name="description" content="Run an Alibi case with a whole class, live.">
+  <meta name="theme-color" content="#F1ECE2">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('alibi:theme');t=t?JSON.parse(t):(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;if(t==='dark')document.querySelector('meta[name=theme-color]').content='#13110E'}catch(e){}</script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#live-view">Skip to the room</a>
+  <header class="site-head">
+    <a class="wordmark" href="./" aria-label="Alibi home">alibi<i>.</i></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#book">Cases</a>
+      <span id="conn" class="conn idle" role="status"><i></i><span>Needs internet</span></span>
+      <a href="notes.html#classroom">Notes</a>
+      <button class="sound theme-btn" data-theme-toggle type="button"><span class="moon" aria-hidden="true"></span></button>
+      <button class="sound" data-sound type="button"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </nav>
+  </header>
+
+  <main id="live-view" class="live-main"></main>
+
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="wordmark" href="./">alibi<i>.</i></a>
+        <p>Practice for the part of learning that a mark can’t see.</p>
+      </div>
+      <nav class="foot-col" aria-label="Product">
+        <h3>Product</h3>
+        <a href="./#book">Casebook</a>
+        <a href="./#/forge">Forge</a>
+        <a href="live.html">Live Room</a>
+        <a href="notes.html">Notes</a>
+      </nav>
+      <nav class="foot-col" aria-label="For teachers">
+        <h3>Teachers</h3>
+        <a href="notes.html#classroom">Running a class</a>
+        <a href="notes.html#cases">The thirteen cases</a>
+        <a href="notes.html#privacy">Privacy</a>
+      </nav>
+      <div class="foot-col">
+        <h3>Project</h3>
+        <span>Built for ConstructEd 2026</span>
+        <span>Works offline, no account</span>
+        <span>Open source, MIT License</span>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Alibi. Released under the MIT License.</span>
+      <span>Live Room messages pass through a public relay and are not stored by Alibi. Use first names only.</span>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/cases.js"></script>
+  <script src="js/plot.js"></script>
+  <script src="js/case-view.js"></script>
+  <script src="js/forge.js"></script>
+  <script src="js/vendor-qrcode.js"></script>
+  <script src="js/live.js"></script>
+  <script src="js/extras.js"></script>
+</body>
+</html>

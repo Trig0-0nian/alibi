@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alibi · The answer is right</title>
+  <meta name="description" content="Thirteen solved problems. Every answer is correct. Every one hides a line that lied.">
+  <meta name="theme-color" content="#F1ECE2">
+  <meta property="og:title" content="Alibi">
+  <meta property="og:description" content="The answer is right. Something in the working isn't.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('alibi:theme');t=t?JSON.parse(t):(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;if(t==='dark')document.querySelector('meta[name=theme-color]').content='#13110E'}catch(e){}</script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#book">Skip to the cases</a>
+
+  <header class="site-head">
+    <a class="wordmark" href="./" aria-label="Alibi home">alibi<i>.</i></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#book">Cases</a>
+      <a href="#/forge">Forge</a>
+      <a href="live.html">Live Room</a>
+      <a href="notes.html">Notes</a>
+      <button class="sound theme-btn" data-theme-toggle type="button"><span class="moon" aria-hidden="true"></span></button>
+      <button class="sound" data-sound type="button"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-copy">
+        <p class="eyebrow">Casebook, volume one</p>
+        <h1>The answer<br>is right.</h1>
+        <p class="kicker">Something in the working isn’t.</p>
+        <a id="start" class="btn primary big" href="#/case/cancel"><span>Open case No. 01</span> <b aria-hidden="true">→</b></a>
+      </div>
+      <a class="scroll-cue" href="#book" aria-label="See all cases"><span></span></a>
+    </section>
+
+    <section class="book-wrap" aria-labelledby="book-h">
+      <div class="book-head">
+        <h2 id="book-h">Casebook</h2>
+        <span id="book-meta" class="meta"></span>
+      </div>
+      <div id="book" class="book" tabindex="-1"></div>
+      <div class="book-head mine-head">
+        <h2>Your cases</h2>
+        <span class="meta">Forged here or opened from a link</span>
+      </div>
+      <div id="mine" class="book"></div>
+      <div class="book-tools"><button id="reset" class="link-btn" type="button" hidden>Reset casebook</button></div>
+    </section>
+
+    <section class="live-band" aria-labelledby="live-h">
+      <div class="live-band-in">
+        <div>
+          <p class="eyebrow light"><span class="dot"></span>Online</p>
+          <h2 id="live-h">Live Room</h2>
+          <p class="live-line">One case on every screen in the room.<br>Every broken method lands on one board.</p>
+        </div>
+        <div class="live-cta">
+          <a class="btn light big" href="live.html">Open the Live Room <b aria-hidden="true">→</b></a>
+          <span class="needs">Needs an internet connection</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="wordmark" href="./">alibi<i>.</i></a>
+        <p>Practice for the part of learning that a mark can’t see.</p>
+      </div>
+      <nav class="foot-col" aria-label="Product">
+        <h3>Product</h3>
+        <a href="#book">Casebook</a>
+        <a href="#/forge">Forge</a>
+        <a href="live.html">Live Room</a>
+        <a href="notes.html">Notes</a>
+      </nav>
+      <nav class="foot-col" aria-label="For teachers">
+        <h3>Teachers</h3>
+        <a href="notes.html#classroom">Running a class</a>
+        <a href="notes.html#cases">The thirteen cases</a>
+        <a href="notes.html#privacy">Privacy</a>
+      </nav>
+      <div class="foot-col">
+        <h3>Project</h3>
+        <span>Built for ConstructEd 2026</span>
+        <span>Works offline, no account</span>
+        <span>Open source, MIT License</span>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> Alibi. Released under the MIT License.</span>
+      <span>No tracking. No sign-up. Your progress stays on this device.</span>
+    </div>
+  </footer>
+
+  <div id="case-layer" class="case-layer" hidden>
+    <div class="case-host"></div>
+  </div>
+
+  <script src="js/core.js"></script>
+  <script src="js/cases.js"></script>
+  <script src="js/plot.js"></script>
+  <script src="js/case-view.js"></script>
+  <script src="js/forge.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/extras.js"></script>
+</body>
+</html>

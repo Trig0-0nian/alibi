@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Notes · Alibi</title>
+  <meta name="description" content="Why Alibi exists, how the cases work, and how to run it with a class.">
+  <meta name="theme-color" content="#F1ECE2">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>try{var t=localStorage.getItem('alibi:theme');t=t?JSON.parse(t):(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;if(t==='dark')document.querySelector('meta[name=theme-color]').content='#13110E'}catch(e){}</script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#doc">Skip to the notes</a>
+  <header class="site-head">
+    <a class="wordmark" href="./" aria-label="Alibi home">alibi<i>.</i></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#book">Cases</a>
+      <a href="live.html">Live Room</a>
+      <a href="notes.html" aria-current="page">Notes</a>
+      <button class="sound theme-btn" data-theme-toggle type="button"><span class="moon" aria-hidden="true"></span></button>
+      <button class="sound" data-sound type="button"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </nav>
+  </header>
+
+  <main id="doc" class="doc">
+    <p class="eyebrow">Notes</p>
+    <h1>About the alibi.</h1>
+    <p class="lead">Most marking checks one thing: the last line. Alibi is practice for checking everything above it.</p>
+
+    <h2>Why this exists</h2>
+    <p>A right answer is weak evidence. A student can simplify 16/64 by crossing out the sixes, land on 1/4, and get full marks. Nobody flags it, because nothing is wrong with the answer. The habit goes home with them and turns up later as a wrong answer in a place where nobody can trace it back.</p>
+    <p>Answer keys, auto-graders, multiple-choice tests and answer-generating tools all look at the final line. So do students, when they check their own work against the back of the book. Every one of those checks passes a lucky method.</p>
+    <p>The same pattern shows up outside school. Averaging two speeds. Treating a loan as if interest never compounds. Checking leap years with a single <code>% 4</code>. Each one gives the right answer on the example in front of you and fails quietly on the next one.</p>
+    <blockquote>The answer was right. The reasoning was lucky. Those are different things, and almost nothing we use to measure learning can tell them apart.</blockquote>
+
+    <h2>The three moves</h2>
+    <div class="moves">
+      <div class="move"><b>Find</b><p>The working reaches a correct answer. One line in it is false. Tap it.</p></div>
+      <div class="move"><b>Break</b><p>Run the same method on a new input until it gives a wrong answer. Drag, throw, or type.</p></div>
+      <div class="move"><b>Explain</b><p>Say why it happened to work the first time. One reason is right; the others are common mix-ups.</p></div>
+    </div>
+    <p>Finding the line asks the learner to read reasoning instead of results. Breaking it asks them to <em>test</em> a method, which is what scientists, engineers and mathematicians do with any claim: look for the case where it fails. Explaining it turns the coincidence into something they understand, so the same trick won’t fool them again.</p>
+
+    <h2>Why breaking, not just spotting</h2>
+    <p>Studying worked examples with errors in them is a well-researched way to learn. In those studies the error usually produces a wrong answer, so there is a visible clue. Alibi uses the harder case: errors that produce a <em>right</em> answer, where the only way to prove the method wrong is to build a counterexample yourself.</p>
+    <p>On the bench, the two rules are drawn only where you have explored. The learner uncovers the gap between the method and the truth by moving through it. They see that the original question sat on the single point where the two lines cross, which is the whole reason the method looked correct.</p>
+    <p class="ref">Further reading: Große, C. S. &amp; Renkl, A. (2007). Finding and fixing errors in worked examples: Can this foster learning outcomes? <i>Learning and Instruction</i>, 17(6). Adams, D. M. et al. (2014). Using erroneous examples to improve mathematics learning with a web-based tutoring system. <i>Computers in Human Behavior</i>, 36.</p>
+
+    <h3>Choices we made on purpose</h3>
+    <ul>
+      <li>No score, no timer, no streaks. The record you keep is the counterexample you found, filed in your casebook.</li>
+      <li>Wrong taps cost nothing. The line gets crossed out and you try again.</li>
+      <li>Hints arrive late, and only nudge. After three misses in Find, and after sixteen tries in Break.</li>
+      <li>The student’s working is written in handwriting, the truth in print. You always know whose reasoning you are looking at.</li>
+    </ul>
+
+    <h2 id="forge">Forge your own</h2>
+    <p>The best test of understanding a shortcut is building one that fools somebody else. In <a href="./#/forge">Forge</a>, a learner writes a question, the real rule and the tempting shortcut as two formulas. Alibi plots both, finds every input where they agree, and lets the learner choose which one becomes the question. The finished case plays exactly like the thirteen built-in ones.</p>
+    <ul>
+      <li>Formulas use <code>x</code> for the input, with + − × ÷ ^, brackets, and sqrt, abs, round, ln, log, exp, sin, cos, tan (in degrees) and pi. Nothing typed is ever run as code.</li>
+      <li>If the formulas never agree, or agree everywhere, Forge says so and explains why that isn’t a case yet.</li>
+      <li>Add up to two tempting wrong reasons and players choose between them. Leave them out and players write their own reason first, then compare it with the author’s.</li>
+      <li><b>Challenge a friend</b> copies a link that contains the whole case. Whoever opens it gets the case in their own casebook. No server is involved.</li>
+      <li>Forged cases also appear in the Live Room picker, so a student’s case can be sent to the whole class.</li>
+    </ul>
+
+    <h2 id="cases">The thirteen cases</h2>
+    <table>
+      <thead><tr><th>No.</th><th>Case</th><th>Lucky at</th><th>The line that lied</th></tr></thead>
+      <tbody>
+        <tr><td>01</td><td>The shortcut</td><td>16/64</td><td>Matching digits can be cancelled</td></tr>
+        <tr><td>02</td><td>The garden</td><td>4 m</td><td>Area is sides × length (that’s the perimeter)</td></tr>
+        <tr><td>03</td><td>The cold morning</td><td>−40 °C</td><td>Celsius and Fahrenheit share numbers</td></tr>
+        <tr><td>04</td><td>The round trip</td><td>equal speeds</td><td>Average speed is the average of the speeds</td></tr>
+        <tr><td>05</td><td>The salt solution</td><td>equal volumes</td><td>A mix lands halfway between its parts</td></tr>
+        <tr><td>06</td><td>The rain log</td><td>3, 5, 7</td><td>The median is halfway between the extremes</td></tr>
+        <tr><td>07</td><td>The power</td><td>2⁴ (and 2²)</td><td>A power multiplies the power, base times</td></tr>
+        <tr><td>08</td><td>The loan</td><td>1 year</td><td>Interest is the same every year</td></tr>
+        <tr><td>09</td><td>The star</td><td>5 sides</td><td>Every corner gives one diagonal</td></tr>
+        <tr><td>10</td><td>The sixes</td><td>1 roll</td><td>Each roll adds another 1/6 chance</td></tr>
+        <tr><td>11</td><td>The two resistors</td><td>6 Ω and 6 Ω</td><td>Parallel always halves the resistance</td></tr>
+        <tr><td>12</td><td>The sale</td><td>a 25% rise</td><td>A rise and a cut cancel out</td></tr>
+        <tr><td>13</td><td>The calendar check</td><td>2024</td><td>A year is exactly 365¼ days</td></tr>
+      </tbody>
+    </table>
+    <p>Each case is built the same way: a real rule, a method that is commonly used in its place, and a question placed exactly where the two agree. New cases only need those three things, which makes the casebook easy to grow in any subject.</p>
+
+    <h2 id="paper">On paper</h2>
+    <p>Every case prints as a worksheet: the working, a table for breaking it, and lines for the explanation. Use <b>Print</b> inside a case, or <b>Print all as worksheets</b> under the casebook to print every case in the current filter. An answer key for the teacher comes last, with the line that lied, one input that breaks the method, and why it worked.</p>
+    <h3>Keys</h3>
+    <p>1 to 9 picks a line, arrow keys move the probe, A, B and C choose an explanation, N opens the next case, P prints, R reads the case aloud, and ? shows the full list.</p>
+
+    <h3>Reading mode</h3>
+    <p>The handwriting on the worksheet is part of the look, but it is not for everyone. <b>Reading mode</b>, under the casebook, swaps it for a plain, larger typeface everywhere. It stays on until you switch it off.</p>
+    <h3>Case file</h3>
+    <p><b>Print my case file</b> lists every method you have broken, with the input that broke it. It is meant to be handed in, or pinned up.</p>
+
+    <h2 id="classroom">Running a class</h2>
+    <ol>
+      <li>Open the <a href="live.html">Live Room</a> on the screen everyone can see and choose <b>Host</b>.</li>
+      <li>Students scan the QR code, or go to the same page and type the five-letter code with their first name.</li>
+      <li>Pick a case. It appears on every student’s screen at once.</li>
+      <li>As students break the method, each counterexample lands on the board as a red crack between the two rules. Their one-line explanations appear underneath.</li>
+      <li>Click any explanation to show it full screen for the class.</li>
+      <li>Talk through the board. Where did most people break it? Did anyone find a second lucky point? Which explanation would convince someone who still believes the shortcut?</li>
+    </ol>
+    <p>When the lesson ends, <b>Download results</b> saves every counterexample and explanation as a spreadsheet file.</p>
+    <h3>Connection</h3>
+    <p>The Live Room needs an internet connection. Everything else in Alibi works offline once the page has loaded. Messages travel through <a href="https://ntfy.sh" rel="noopener">ntfy.sh</a>, a free, open-source relay. For large classes on one school network, a school can run its own ntfy server and add <code>?relay=https://your-server</code> to the Live Room address. To try the room on a single computer without internet, add <code>?local</code> and use two browser tabs.</p>
+
+    <h2 id="privacy">Privacy</h2>
+    <p>There are no accounts and no tracking. Casebook progress and forged cases are saved in your own browser and never leave the device unless you share a link. In the Live Room, the first name a student types, their counterexample and their one-line explanation pass through the relay so the host can see them. The relay keeps messages for a few hours and then deletes them. Alibi stores nothing. We recommend first names only.</p>
+
+    <h2>Access</h2>
+    <ul>
+      <li>Every step works with a keyboard. On the bench, arrow keys move the probe, and Shift moves it ten steps.</li>
+      <li>Motion follows your system setting. With reduced motion on, animations settle instantly.</li>
+      <li>Sound is made in the browser, never required, and can be switched off from the top bar.</li>
+      <li>Runs on phones, tablets and old laptops, with no install and no download beyond the page.</li>
+      <li>Dark paper for evening study, from the moon button in the top bar. It follows your system setting the first time.</li>
+      <li>When Alibi is served from a website, it can be installed as an app and keeps working with no connection.</li>
+    </ul>
+
+    <h2>Credits</h2>
+    <p class="ref">Type: Fraunces, Instrument Sans, JetBrains Mono and Caveat, all under the SIL Open Font License. QR codes: qrcode-generator by Kazuhiko Arase, MIT License. Live relay: ntfy by Philipp C. Heckel. Alibi itself is released under the MIT License.</p>
+  </main>
+
+  <footer class="site-foot">
+    <div class="foot-in">
+      <div class="foot-brand">
+        <a class="wordmark" href="./">alibi<i>.</i></a>
+        <p>Practice for the part of learning that a mark can’t see.</p>
+      </div>
+      <nav class="foot-col" aria-label="Product">
+        <h3>Product</h3>
+        <a href="./#book">Casebook</a>
+        <a href="./#/forge">Forge</a>
+        <a href="live.html">Live Room</a>
+        <a href="notes.html">Notes</a>
+      </nav>
+      <nav class="foot-col" aria-label="For teachers">
+        <h3>Teachers</h3>
+        <a href="#classroom">Running a class</a>
+        <a href="#cases">The thirteen cases</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <div class="foot-col">
+        <h3>Project</h3>
+        <span>Built for ConstructEd 2026</span>
+        <span>Works offline, no account</span>
+        <span>Open source, MIT License</span>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Alibi. Released under the MIT License.</span>
+      <span>No tracking. No sign-up. Your progress stays on this device.</span>
+    </div>
+  </footer>
+  <script src="js/core.js"></script>
+  <script>A.wireSoundToggle();</script>
+</body>
+</html>
